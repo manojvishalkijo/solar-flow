@@ -1,0 +1,10 @@
+project_id = "vzwpvkenuqmkiyxxvoxu"
+
+[functions.predict-energy]
+verify_jwt = false
+
+[functions.schedule-optimize]
+verify_jwt = false
+
+[functions.schedule-priority]
+verify_jwt = false
